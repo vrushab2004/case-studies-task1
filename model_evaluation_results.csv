@@ -1,0 +1,5 @@
+Dataset,Model,Accuracy,Precision,Recall,F1-score,ROC-AUC
+Dataset 1 (IBM Telco),Decision Tree,0.762,0.54,0.709,0.613,0.82
+Dataset 1 (IBM Telco),Neural Network (MLP),0.757,0.529,0.765,0.625,0.828
+Dataset 2 (Synthetic),Decision Tree,0.585,0.228,0.565,0.325,0.555
+Dataset 2 (Synthetic),Neural Network (MLP),0.6,0.226,0.522,0.316,0.6
